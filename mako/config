@@ -1,0 +1,7 @@
+font=freesans 10
+background-color=#2E8C7E
+margin=30
+border-color=#2FDECF
+border-radius=2
+ignore-timeout=1
+default-timeout=5000
